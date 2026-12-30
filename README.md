@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://orproject.ru/brand/or-logo-r5-icon.png" alt="OrProject" width="112" />
+  <img src="./orproject-christmas-icon.png" alt="OrProject" width="112" />
 </p>
 
 <h1 align="center">OrProject Launcher</h1>
