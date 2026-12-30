@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://orproject.ru/">Официальный сайт</a> ·
-  <a href="https://github.com/aromaticdev/orproject/releases/download/v6.0.4/OrProjectLauncher.exe">Скачать 6.0.4 для Windows</a> ·
+  <a href="https://orproject.ru/orproject.exe">Скачать для Windows</a> ·
   <a href="https://github.com/aromaticdev/orproject/releases">Релизы на GitHub</a>
 </p>
 
@@ -23,8 +23,6 @@
 ## О проекте
 
 **OrProject Launcher** объединяет персонализацию рабочего стола Windows 11 и утилиты для работы, игр и оптимизации. Живые обои, виджеты, курсоры, темы и пресеты доступны в едином интерфейсе.
-
-**Актуальный релиз: [6.0.4](https://github.com/aromaticdev/orproject/releases/tag/v6.0.4).** В версии исправлено мерцание живых обоев при зацикливании и подтверждение первого кадра, улучшены стабильность и оформление. 
 
 Этот репозиторий предназначен **только для публикации релизов** OrProject Launcher. Исходный код приложения здесь не размещается.
 
@@ -50,7 +48,7 @@
 ## Как начать
 
 1. Откройте [официальный сайт OrProject](https://orproject.ru/) или раздел [Releases](https://github.com/aromaticdev/orproject/releases).
-2. Скачайте [актуальную сборку OrProjectLauncher.exe](https://github.com/aromaticdev/orproject/releases/download/v6.0.4/OrProjectLauncher.exe) для Windows 11.
+2. Скачайте [актуальную сборку OrProjectLauncher.exe](https://orproject.ru/orproject.exe) для Windows 11.
 3. Запустите приложение, настройте интерфейс и выберите нужные инструменты.
 
 Лаунчер распространяется в виде готовой сборки с .NET 8. Установка отдельной среды выполнения не требуется.
