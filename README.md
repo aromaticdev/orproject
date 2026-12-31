@@ -16,6 +16,18 @@
 
 ---
 
+## Актуальная версия — 6.0.4
+
+[Скачать OrProjectLauncher.exe с GitHub](https://github.com/aromaticdev/orproject/releases/download/v6.0.4/OrProjectLauncher.exe) · [Описание релиза](https://github.com/aromaticdev/orproject/releases/tag/v6.0.4)
+
+- Улучшены зацикливание живых обоев и обработка первого кадра.
+- Повышена стабильность OrWidgets, панели задач и музыкальных виджетов.
+- Обновлены курсоры, пресеты и единое оформление интерфейса.
+- Добавлены настройки снега и улучшено управление музыкой.
+
+SHA-256: `9ABCD255CA3CEFEB9A9EEDF3B3455AF93329F1FF28471CCE970E9C0DD13167FE`
+
+
 <p align="center">
   <img src="https://orproject.ru/brand/launcher-5.1.0.5-cropped.webp" alt="Интерфейс предыдущей версии OrProject Launcher 5.1.0.5" width="760" />
 </p>
